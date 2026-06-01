@@ -1,4 +1,4 @@
-# Veriko-Maisuradze
+# Veriko Maisuradze
 QA Manual Tester Portfolio
 # Hi, I'm Veriko 👋
 
