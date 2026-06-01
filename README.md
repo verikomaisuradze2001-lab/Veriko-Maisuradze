@@ -33,7 +33,7 @@ Also completed an end-to-end real estate web testing project.
 
 ## 💼 Experience
 - 🔧 **Workplace Experience & People Operations** — Bolt Georgia *(2025 – Present)*
-- 🧪 **Junior QA Trainee** — GenoFit QA Manual Pro *(Completed 2026)*
+- 🧪 **Junior QA Trainee** — GenoFit QA Manual Pro *(Completed May 2026)*
 - 🌐 **End-to-End Web Testing** — Real Estate Project via Upwork
 
 ---
